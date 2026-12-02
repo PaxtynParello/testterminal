@@ -1,8 +1,9 @@
 import './App.css'
+import cat from './assets/cat.jpg'
 
 function App() {
 
-  const yourName = "Your Name Here";
+  const yourName = "Paxtyn";
 
   const currentYear = 2026;
 
@@ -28,7 +29,7 @@ function App() {
       
       <p>My favorite color is {color}</p>
 
-
+    <img src ={cat} alt="cat" />
 
     </div>
 
